@@ -10,14 +10,7 @@ Functionalities include login, shopping cart, searching, adding and updating boo
 ![](screenshots/book3.JPG)
 
 ## Contributors
-- **Geraldine:** Adding of new book to inventory (with validation and file upload features), Home page (CSS)
-- **Kyler:** Checkout, Integration
-- **Saphira:** Book details, Integration
-- **Priyanga & Shalin:** Home page
-- **Pengkai:** Checkout
-- **Cheng Yuan:** Login
-- **Yan Bo:** Site master, Integration
-- **Fiona:** Update Inventory
+Myself ofc 
 
 ## Running the project
 - Import the database Team10BookShop.bak into SSMS 
